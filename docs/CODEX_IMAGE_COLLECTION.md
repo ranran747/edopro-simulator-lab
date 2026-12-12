@@ -56,7 +56,7 @@ python tools/profile_assets.py --profile <slug> --runtime "<RUNTIME>" theme --of
 
 ## カード表面の再混入チェック・背景/スリーブの例外
 
-ローカル画像フォルダーをGit作業ツリー外に置き、`.gitignore.local-art.fragment`相当の除外を適用する。公開担当は、許可した背景/スリーブだけを完全なパス・SHA-256で照合し、下記の検査を使う。カード表面が入ったsource ZIP・旧Releaseの追加画像ZIPも公開候補に混ぜない。背景とカード裏面/スリーブを含むだけのパッケージは許可リストで検証する。公開先tagは公開担当の`windows-2026.11.21-preview3-local-card-art`への再構築対象。
+ローカル画像フォルダーをGit作業ツリー外に置き、`.gitignore.local-art.fragment`相当の除外を適用する。公開担当は、許可した背景/スリーブだけを完全なパス・SHA-256で照合し、下記の検査を使う。カード表面が入ったsource ZIP・旧Releaseの追加画像ZIPも公開候補に混ぜない。背景とカード裏面/スリーブを含むだけのパッケージは許可リストで検証する。作品ごとの公開版と対応ソースは[配布一覧](DOWNLOADS.md)で確認する。
 
 ```powershell
 python tools/check_no_images.py --repo . --index --allowlist "<Git用許可リストJSON>"

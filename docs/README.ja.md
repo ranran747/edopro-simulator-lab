@@ -2,6 +2,8 @@
 
 [配布一覧・FAQ](DOWNLOADS.md) · [Codexカード画像収集](CODEX_IMAGE_COLLECTION.md) · [English](../README.md)
 
+[2026年12月13日版](https://github.com/ranran747/edopro-simulator-lab/releases/tag/windows-2026.12.13-preview4-bot)では、名探偵コナン TCGの「緑 コナンと平次 恋の暗号」とユニオンアリーナの「赤 カミナ/シモン」（TTG_R）を使う対戦AIを調整しました。
+
 各ゲーム向けの非公式Windowsシミュレーターです。配布一覧から作品の本体と対応ソースを選び、新しいフォルダーへ展開して`Start.cmd`を実行します。
 
 本体には専用exe・コア・DB・Lua・起動ファイル・背景・スリーブを同梱しています。**カード表面画像は同梱していません。** カード表面は`NO IMAGE`などで表示され、必要なら作品別Codexプロンプトで画像をPC内へ収集・追加できます。背景やスリーブの再収集は不要です。

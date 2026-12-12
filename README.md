@@ -2,6 +2,8 @@
 
 [日本語](docs/README.ja.md) · [Download catalog](docs/DOWNLOADS.md) · [Collect card faces with Codex](docs/CODEX_IMAGE_COLLECTION.md) · [note tip](https://note.com/muutan_ai_lab/n/n615b21d388af) · [GitHub Sponsors](https://github.com/sponsors/ranran747)
 
+[December 13, 2026 preview](https://github.com/ranran747/edopro-simulator-lab/releases/tag/windows-2026.12.13-preview4-bot) updates the AI for two tournament decks in Detective Conan TCG and Union Arena. See the release notes for deck selection and tests.
+
 Unofficial Windows simulators for ten card games. Choose a game in the [download catalog](docs/DOWNLOADS.md). The client, core, matching card/rule pack, launcher, backgrounds and card sleeves are included. **Card-face images are not distributed.** Add them locally with the common Codex collection prompt or the game-specific prompt linked in the catalog.
 
 Extract the Windows build into a new directory and run `Start.cmd`. Card faces may show `NO IMAGE` until local artwork is added. Read the matching release notes for tested modes, decks and known limitations. [The 33-second introduction](https://www.youtube.com/watch?v=6zaFEprMObA) shows a local installation after card-face artwork was added.

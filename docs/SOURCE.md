@@ -8,6 +8,6 @@
 
 ## Windows previews and local artwork
 
-Each current Windows preview has a matching source ZIP in the [same release](https://github.com/ranran747/edopro-simulator-lab/releases/tag/windows-2026.11.21-preview3-local-card-art). The source includes the modified client and engine with dependency notices and build instructions. Missing UI textures use neutral in-memory fallbacks; no card artwork is embedded in those fallbacks.
+Each current Windows preview has a matching source ZIP linked beside its Windows ZIP in the [download catalog](DOWNLOADS.md). The source includes the modified client and engine with dependency notices and build instructions. Missing UI textures use neutral in-memory fallbacks; no card artwork is embedded in those fallbacks.
 
 Backgrounds and card backs/sleeves are the only bundled image files. The binary archive includes an exact-path/SHA-256 image allowlist. Card-face images are collected locally using the [Codex prompts](CODEX_IMAGE_COLLECTION.md), and are not part of the public source or binary archives.
